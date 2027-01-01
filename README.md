@@ -16,12 +16,25 @@ A chat app for the [Extensa](https://github.com/dialectmaterial/extensa) inferen
 - Python 3.10 or newer
 - A running Extensa server (default `http://127.0.0.1:8087`)
 
-## Quick start
-1. Start Extensa.
-2. If Extensa uses an API key, copy `.env.example` to `.env` and add your key.
-3. Run `VERIFY_EXTENSA.bat` to check the connection.
-4. Run `START_EXTENSA_STUDIO.bat`.
-5. The app opens at `http://127.0.0.1:8787`.
+## First-time setup
+You only need to do this once.
+
+1. Install Python 3.10 or newer. During installation, tick **Add python.exe to PATH**.
+2. Download this project and unzip it.
+3. **Start your Extensa server** and leave its window open. If you haven't set it up yet, follow the [Extensa instructions](https://github.com/dialectmaterial/extensa).
+4. If your Extensa server uses an API key, make a copy of `.env.example`, name it `.env`, and put your key after `EXTENSA_API_KEY=`.
+5. Double-click `VERIFY_EXTENSA.bat` to check that the app can reach Extensa.
+6. Double-click `START_EXTENSA_STUDIO.bat`.
+
+## Everyday use
+After the first setup, you only need two steps:
+
+1. **Start your Extensa server** and leave its window open.
+2. Double-click `START_EXTENSA_STUDIO.bat`.
+
+Your browser opens at `http://127.0.0.1:8787`, and you can start chatting.
+
+> **Important:** Extensa Studio does not start Extensa for you. Always start the Extensa server first.
 
 ## Privacy
 The app listens only on your computer. Chats and statistics are stored locally in `data/studio.db`.
