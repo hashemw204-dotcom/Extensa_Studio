@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/Screenshot 2027-01-01 214930.png" width="100%">
+</p>
+
+
 # Extensa Studio
 
 A chat app for the [Extensa](https://github.com/dialectmaterial/extensa) inference engine that runs on your own computer. You chat with your local model in the browser, and the app records how fast and how much it generates.
